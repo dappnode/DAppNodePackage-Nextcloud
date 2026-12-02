@@ -45,7 +45,7 @@ jobs:
           version="${{ steps.build.outputs.version }}"
           hash="${{ steps.build.outputs.hash }}"
           release_dir="${{ steps.build.outputs.release_dir }}"
-          tag="v${version}-${{ github.run_number }}"
+          tag="v${version}"
 
           encoded_hash=$(python3 -c "import urllib.parse; print(urllib.parse.quote('$hash', safe=''))")
           install_link="http://my.dappnode/installer/public/${encoded_hash}"
