@@ -24,7 +24,7 @@
     {
       "arg": "UPSTREAM_VERSION",
       "repo": "nextcloud/server",
-      "version": "35.0.3"
+      "version": "34.0.6"
     }
   ],
   "version": "0.1.2"

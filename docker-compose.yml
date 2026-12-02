@@ -4,7 +4,7 @@ services:
     build:
       context: nextcloud
       args:
-        UPSTREAM_VERSION: 35.0.3
+        UPSTREAM_VERSION: 34.0.6
     volumes:
       - nextcloud-data:/var/www/html
     restart: unless-stopped
